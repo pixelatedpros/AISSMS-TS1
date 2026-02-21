@@ -18,14 +18,13 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from api.routes import router
 from api.routes_auth import router as auth_router
 from api.routes_reports import router as reports_router
-from api.database import engine, Base
+from api.database import connect_to_mongo, close_mongo_connection
 
 # Setup production-style logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("api")
 
-# Create database tables
-Base.metadata.create_all(bind=engine)
+# Fastapi app setup
 
 app = FastAPI(
     title="Smart City Road Safety Portal",
@@ -33,6 +32,15 @@ app = FastAPI(
     version="2.0.0"
 )
 
+@app.on_event("startup")
+async def startup_db_client():
+    await connect_to_mongo()
+    logger.info("Connected to MongoDB!")
+
+@app.on_event("shutdown")
+async def shutdown_db_client():
+    await close_mongo_connection()
+    logger.info("Closed MongoDB connection.")
 
 from starlette.middleware.base import BaseHTTPMiddleware
 

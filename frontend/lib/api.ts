@@ -2,13 +2,13 @@ import { Location, DashboardMetrics, RiskSeverity, InfrastructureMetrics } from 
 // No mock data imports - purely dynamic
 
 
-const API_BASE_URL = 'http://localhost:8001/api/v1';
+const API_BASE_URL = 'http://localhost:8000/api/v1';
 
 export async function loginUser(email: string, password: string) {
   const formData = new URLSearchParams();
   formData.append('username', email);
   formData.append('password', password);
-  
+
   const res = await fetch(`${API_BASE_URL}/auth/login`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
@@ -39,9 +39,9 @@ export async function getMe(token: string) {
 export async function submitReport(token: string, data: any) {
   const res = await fetch(`${API_BASE_URL}/reports/`, {
     method: 'POST',
-    headers: { 
+    headers: {
       'Content-Type': 'application/json',
-      'Authorization': `Bearer ${token}` 
+      'Authorization': `Bearer ${token}`
     },
     body: JSON.stringify(data)
   });
@@ -91,20 +91,20 @@ export async function fetchLocations(): Promise<Location[]> {
   try {
     const res = await fetch(`${API_BASE_URL}/hotspots`, { cache: 'no-store' });
     const data = await res.json();
-    
+
     if (data.status === 'success' && data.hotspots) {
       return data.hotspots.map((hotspot: any, index: number) => {
         const densityNorm = Math.min((hotspot.cluster_density_score / 50) * 100, 100);
-        const avgSevScore = Math.max((3 - hotspot.avg_severity) * 50, 20); 
-        
+        const avgSevScore = Math.max((3 - hotspot.avg_severity) * 50, 20);
+
         const finalScore = Math.round((densityNorm + avgSevScore) / 2);
-        
+
         return {
           id: `cluster-${hotspot.cluster_id}`,
           lat: hotspot.centroid_lat,
           lng: hotspot.centroid_lon,
           name: HOTSPOT_NAMES[hotspot.cluster_id % HOTSPOT_NAMES.length] + ` (Zone ${hotspot.cluster_id + 1})`,
-          district: 'Accident Cluster', 
+          district: 'Accident Cluster',
           metrics: {
             score: finalScore,
             severity: getSeverity(finalScore),
@@ -127,7 +127,7 @@ export async function fetchLocations(): Promise<Location[]> {
   } catch (err) {
     console.error("Failed to fetch hotspots from backend:", err);
   }
-  
+
   return []; // No mock fallback, return empty dynamic state
 }
 
@@ -141,7 +141,7 @@ export async function fetchDashboardMetrics(locations: Location[]): Promise<Dash
       systemHealth: 100
     };
   }
-  
+
   const totalRiskLocations = locations.length;
   const criticalZones = locations.filter(l => l.metrics.severity === 'critical').length;
   const avgRiskScore = locations.reduce((sum, l) => sum + l.metrics.score, 0) / locations.length;
@@ -160,7 +160,7 @@ export async function submitInfrastructureAnalysis(metrics: InfrastructureMetric
   try {
     const payload = {
       Speed_limit: (metrics.speedLimit / 100) * 70, // 0-70 scale
-      Junction_Detail: metrics.junctionType > 50 ? "3" : "0", 
+      Junction_Detail: metrics.junctionType > 50 ? "3" : "0",
       Road_Surface_Conditions: metrics.surfaceCondition > 50 ? "1" : "2",
       Light_Conditions: metrics.lighting > 50 ? "1" : "4",
       Urban_or_Rural_Area: "1",
@@ -176,7 +176,7 @@ export async function submitInfrastructureAnalysis(metrics: InfrastructureMetric
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload)
     });
-    
+
     return await res.json();
   } catch (e) {
     console.error(e);
@@ -188,7 +188,7 @@ export async function submitHybridAnalysis(metrics: InfrastructureMetrics) {
   try {
     const payload = {
       Speed_limit: (metrics.speedLimit / 100) * 70,
-      Junction_Detail: metrics.junctionType > 50 ? "3" : "0", 
+      Junction_Detail: metrics.junctionType > 50 ? "3" : "0",
       Road_Surface_Conditions: metrics.surfaceCondition > 50 ? "1" : "2",
       Light_Conditions: metrics.lighting > 50 ? "1" : "4",
       Urban_or_Rural_Area: "1",
@@ -204,7 +204,7 @@ export async function submitHybridAnalysis(metrics: InfrastructureMetrics) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload)
     });
-    
+
     return await res.json();
   } catch (e) {
     console.error(e);

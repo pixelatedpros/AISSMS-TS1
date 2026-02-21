@@ -1,21 +1,22 @@
-from sqlalchemy import create_engine
-from sqlalchemy.orm import sessionmaker
-from sqlalchemy.orm import declarative_base
+import os
+from motor.motor_asyncio import AsyncIOMotorClient
 
-SQLALCHEMY_DATABASE_URL = "sqlite:///./sqlite.db"
-# If using postgres later:
-# SQLALCHEMY_DATABASE_URL = "postgresql://user:password@postgresserver/db"
+DATABASE_URL = os.getenv("DATABASE_URL", "mongodb://localhost:27017")
 
-engine = create_engine(
-    SQLALCHEMY_DATABASE_URL, connect_args={"check_same_thread": False}
-)
-SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+class Database:
+    client: AsyncIOMotorClient = None
+    db = None
 
-Base = declarative_base()
+db_instance = Database()
+
+async def connect_to_mongo():
+    db_instance.client = AsyncIOMotorClient(DATABASE_URL)
+    # The database name from the connection string or default to "AISSMS-TS1"
+    db_instance.db = db_instance.client.get_database("AISSMS-TS1")
+
+async def close_mongo_connection():
+    if db_instance.client:
+        db_instance.client.close()
 
 def get_db():
-    db = SessionLocal()
-    try:
-        yield db
-    finally:
-        db.close()
+    return db_instance.db
