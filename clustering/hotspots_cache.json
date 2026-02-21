@@ -1,0 +1,1397 @@
+{
+    "status": "success",
+    "hotspots": [
+        {
+            "cluster_id": 0,
+            "centroid_lat": 14.70395753,
+            "centroid_lon": 78.576087382,
+            "num_accidents": 10,
+            "avg_severity": 2.9,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 1,
+            "centroid_lat": 14.760758064193547,
+            "centroid_lon": 78.49596024758063,
+            "num_accidents": 62,
+            "avg_severity": 2.870967741935484,
+            "cluster_density_score": 78.94085177358009
+        },
+        {
+            "cluster_id": 2,
+            "centroid_lat": 14.771156509411766,
+            "centroid_lon": 78.60658731411766,
+            "num_accidents": 17,
+            "avg_severity": 2.9411764705882355,
+            "cluster_density_score": 21.645072260497766
+        },
+        {
+            "cluster_id": 3,
+            "centroid_lat": 14.7376529,
+            "centroid_lon": 78.50608770027777,
+            "num_accidents": 36,
+            "avg_severity": 2.888888888888889,
+            "cluster_density_score": 45.83662361046586
+        },
+        {
+            "cluster_id": 4,
+            "centroid_lat": 14.718599507812499,
+            "centroid_lon": 78.53235997343751,
+            "num_accidents": 32,
+            "avg_severity": 2.875,
+            "cluster_density_score": 40.74366543152521
+        },
+        {
+            "cluster_id": 5,
+            "centroid_lat": 14.720320312580645,
+            "centroid_lon": 78.63639339580646,
+            "num_accidents": 31,
+            "avg_severity": 2.935483870967742,
+            "cluster_density_score": 39.470425886790046
+        },
+        {
+            "cluster_id": 6,
+            "centroid_lat": 14.79406468826087,
+            "centroid_lon": 78.5969574973913,
+            "num_accidents": 23,
+            "avg_severity": 2.8260869565217392,
+            "cluster_density_score": 29.284509528908742
+        },
+        {
+            "cluster_id": 7,
+            "centroid_lat": 14.797365302105264,
+            "centroid_lon": 78.58574598,
+            "num_accidents": 19,
+            "avg_severity": 2.8421052631578947,
+            "cluster_density_score": 24.19155134996809
+        },
+        {
+            "cluster_id": 8,
+            "centroid_lat": 14.694149704782609,
+            "centroid_lon": 78.60526972565216,
+            "num_accidents": 23,
+            "avg_severity": 2.9130434782608696,
+            "cluster_density_score": 29.284509528908742
+        },
+        {
+            "cluster_id": 9,
+            "centroid_lat": 14.764299504583335,
+            "centroid_lon": 78.51571350541667,
+            "num_accidents": 24,
+            "avg_severity": 2.9166666666666665,
+            "cluster_density_score": 30.557749073643905
+        },
+        {
+            "cluster_id": 10,
+            "centroid_lat": 14.700677095999998,
+            "centroid_lon": 78.51053522599999,
+            "num_accidents": 10,
+            "avg_severity": 3.0,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 11,
+            "centroid_lat": 14.795207777777778,
+            "centroid_lon": 78.52889968055557,
+            "num_accidents": 36,
+            "avg_severity": 2.9166666666666665,
+            "cluster_density_score": 45.83662361046586
+        },
+        {
+            "cluster_id": 12,
+            "centroid_lat": 14.762428017931034,
+            "centroid_lon": 78.59360748,
+            "num_accidents": 29,
+            "avg_severity": 2.9310344827586206,
+            "cluster_density_score": 36.92394679731972
+        },
+        {
+            "cluster_id": 13,
+            "centroid_lat": 14.705813777037035,
+            "centroid_lon": 78.59304670629629,
+            "num_accidents": 27,
+            "avg_severity": 2.962962962962963,
+            "cluster_density_score": 34.37746770784939
+        },
+        {
+            "cluster_id": 14,
+            "centroid_lat": 14.669774827333335,
+            "centroid_lon": 78.57058208333333,
+            "num_accidents": 15,
+            "avg_severity": 2.933333333333333,
+            "cluster_density_score": 19.098593171027442
+        },
+        {
+            "cluster_id": 15,
+            "centroid_lat": 14.745655073214284,
+            "centroid_lon": 78.46783523750001,
+            "num_accidents": 28,
+            "avg_severity": 3.0,
+            "cluster_density_score": 35.65070725258456
+        },
+        {
+            "cluster_id": 16,
+            "centroid_lat": 14.731977919677423,
+            "centroid_lon": 78.47716897709678,
+            "num_accidents": 31,
+            "avg_severity": 2.806451612903226,
+            "cluster_density_score": 39.470425886790046
+        },
+        {
+            "cluster_id": 17,
+            "centroid_lat": 14.68607353,
+            "centroid_lon": 78.57459405083331,
+            "num_accidents": 12,
+            "avg_severity": 2.8333333333333335,
+            "cluster_density_score": 15.278874536821952
+        },
+        {
+            "cluster_id": 18,
+            "centroid_lat": 14.67653914130435,
+            "centroid_lon": 78.63230792,
+            "num_accidents": 23,
+            "avg_severity": 2.9565217391304346,
+            "cluster_density_score": 29.284509528908742
+        },
+        {
+            "cluster_id": 19,
+            "centroid_lat": 14.7125532975,
+            "centroid_lon": 78.60854547437499,
+            "num_accidents": 16,
+            "avg_severity": 2.875,
+            "cluster_density_score": 20.371832715762604
+        },
+        {
+            "cluster_id": 20,
+            "centroid_lat": 14.70467666131579,
+            "centroid_lon": 78.5609782263158,
+            "num_accidents": 38,
+            "avg_severity": 2.8947368421052633,
+            "cluster_density_score": 48.38310269993618
+        },
+        {
+            "cluster_id": 21,
+            "centroid_lat": 14.700954440000002,
+            "centroid_lon": 78.63737877800001,
+            "num_accidents": 15,
+            "avg_severity": 2.8666666666666667,
+            "cluster_density_score": 19.098593171027442
+        },
+        {
+            "cluster_id": 22,
+            "centroid_lat": 14.715459787,
+            "centroid_lon": 78.47993242200002,
+            "num_accidents": 10,
+            "avg_severity": 3.0,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 23,
+            "centroid_lat": 14.800511206785712,
+            "centroid_lon": 78.55939439107144,
+            "num_accidents": 28,
+            "avg_severity": 2.7857142857142856,
+            "cluster_density_score": 35.65070725258456
+        },
+        {
+            "cluster_id": 24,
+            "centroid_lat": 14.6609946928,
+            "centroid_lon": 78.5138148416,
+            "num_accidents": 25,
+            "avg_severity": 2.96,
+            "cluster_density_score": 31.830988618379067
+        },
+        {
+            "cluster_id": 25,
+            "centroid_lat": 14.753471069375,
+            "centroid_lon": 78.52235310875,
+            "num_accidents": 16,
+            "avg_severity": 2.875,
+            "cluster_density_score": 20.371832715762604
+        },
+        {
+            "cluster_id": 26,
+            "centroid_lat": 14.72065793352941,
+            "centroid_lon": 78.46849393647058,
+            "num_accidents": 17,
+            "avg_severity": 2.8823529411764706,
+            "cluster_density_score": 21.645072260497766
+        },
+        {
+            "cluster_id": 27,
+            "centroid_lat": 14.74373203,
+            "centroid_lon": 78.53792316799999,
+            "num_accidents": 15,
+            "avg_severity": 3.0,
+            "cluster_density_score": 19.098593171027442
+        },
+        {
+            "cluster_id": 28,
+            "centroid_lat": 14.681637497037036,
+            "centroid_lon": 78.49032415185185,
+            "num_accidents": 27,
+            "avg_severity": 2.814814814814815,
+            "cluster_density_score": 34.37746770784939
+        },
+        {
+            "cluster_id": 29,
+            "centroid_lat": 14.663732500909088,
+            "centroid_lon": 78.61517789681817,
+            "num_accidents": 22,
+            "avg_severity": 2.8636363636363638,
+            "cluster_density_score": 28.01126998417358
+        },
+        {
+            "cluster_id": 30,
+            "centroid_lat": 14.783442746969696,
+            "centroid_lon": 78.53506083787879,
+            "num_accidents": 33,
+            "avg_severity": 2.9393939393939394,
+            "cluster_density_score": 42.01690497626037
+        },
+        {
+            "cluster_id": 31,
+            "centroid_lat": 14.714783205500002,
+            "centroid_lon": 78.50539295749999,
+            "num_accidents": 20,
+            "avg_severity": 2.9,
+            "cluster_density_score": 25.464790894703256
+        },
+        {
+            "cluster_id": 32,
+            "centroid_lat": 14.715387528125,
+            "centroid_lon": 78.619004684375,
+            "num_accidents": 16,
+            "avg_severity": 2.9375,
+            "cluster_density_score": 20.371832715762604
+        },
+        {
+            "cluster_id": 33,
+            "centroid_lat": 14.800785485555556,
+            "centroid_lon": 78.5136528861111,
+            "num_accidents": 18,
+            "avg_severity": 2.7222222222222223,
+            "cluster_density_score": 22.91831180523293
+        },
+        {
+            "cluster_id": 34,
+            "centroid_lat": 14.77807762128205,
+            "centroid_lon": 78.49473721384615,
+            "num_accidents": 39,
+            "avg_severity": 2.8974358974358974,
+            "cluster_density_score": 49.65634224467134
+        },
+        {
+            "cluster_id": 35,
+            "centroid_lat": 14.668612376190476,
+            "centroid_lon": 78.47687540190476,
+            "num_accidents": 21,
+            "avg_severity": 2.9523809523809526,
+            "cluster_density_score": 26.73803043943842
+        },
+        {
+            "cluster_id": 36,
+            "centroid_lat": 14.722896340357142,
+            "centroid_lon": 78.55466920642857,
+            "num_accidents": 28,
+            "avg_severity": 2.892857142857143,
+            "cluster_density_score": 35.65070725258456
+        },
+        {
+            "cluster_id": 37,
+            "centroid_lat": 14.759725384615384,
+            "centroid_lon": 78.54370813846154,
+            "num_accidents": 26,
+            "avg_severity": 2.923076923076923,
+            "cluster_density_score": 33.10422816311423
+        },
+        {
+            "cluster_id": 38,
+            "centroid_lat": 14.771554500909092,
+            "centroid_lon": 78.57589027090908,
+            "num_accidents": 11,
+            "avg_severity": 3.0,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 39,
+            "centroid_lat": 14.686673945714285,
+            "centroid_lon": 78.48064713250001,
+            "num_accidents": 28,
+            "avg_severity": 2.857142857142857,
+            "cluster_density_score": 35.65070725258456
+        },
+        {
+            "cluster_id": 40,
+            "centroid_lat": 14.779933911176471,
+            "centroid_lon": 78.46731536058824,
+            "num_accidents": 17,
+            "avg_severity": 2.8823529411764706,
+            "cluster_density_score": 21.645072260497766
+        },
+        {
+            "cluster_id": 41,
+            "centroid_lat": 14.705377712105264,
+            "centroid_lon": 78.54044368736841,
+            "num_accidents": 19,
+            "avg_severity": 2.9473684210526314,
+            "cluster_density_score": 24.19155134996809
+        },
+        {
+            "cluster_id": 42,
+            "centroid_lat": 14.662045869999998,
+            "centroid_lon": 78.49011874846154,
+            "num_accidents": 13,
+            "avg_severity": 2.8461538461538463,
+            "cluster_density_score": 16.552114081557114
+        },
+        {
+            "cluster_id": 43,
+            "centroid_lat": 14.795976506428573,
+            "centroid_lon": 78.49930254642857,
+            "num_accidents": 14,
+            "avg_severity": 2.7857142857142856,
+            "cluster_density_score": 17.82535362629228
+        },
+        {
+            "cluster_id": 44,
+            "centroid_lat": 14.681704165384614,
+            "centroid_lon": 78.53591074692308,
+            "num_accidents": 13,
+            "avg_severity": 2.769230769230769,
+            "cluster_density_score": 16.552114081557114
+        },
+        {
+            "cluster_id": 45,
+            "centroid_lat": 14.746183527,
+            "centroid_lon": 78.588684213,
+            "num_accidents": 10,
+            "avg_severity": 2.9,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 46,
+            "centroid_lat": 14.778140934545455,
+            "centroid_lon": 78.63040601636364,
+            "num_accidents": 11,
+            "avg_severity": 2.6363636363636362,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 47,
+            "centroid_lat": 14.77768798,
+            "centroid_lon": 78.54362334777778,
+            "num_accidents": 9,
+            "avg_severity": 2.888888888888889,
+            "cluster_density_score": 11.459155902616464
+        },
+        {
+            "cluster_id": 48,
+            "centroid_lat": 14.687034597142858,
+            "centroid_lon": 78.59345114357143,
+            "num_accidents": 14,
+            "avg_severity": 2.9285714285714284,
+            "cluster_density_score": 17.82535362629228
+        },
+        {
+            "cluster_id": 49,
+            "centroid_lat": 14.693263058,
+            "centroid_lon": 78.56703105200002,
+            "num_accidents": 10,
+            "avg_severity": 3.0,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 50,
+            "centroid_lat": 14.739342169285715,
+            "centroid_lon": 78.57548950285715,
+            "num_accidents": 14,
+            "avg_severity": 2.9285714285714284,
+            "cluster_density_score": 17.82535362629228
+        },
+        {
+            "cluster_id": 51,
+            "centroid_lat": 14.742887711111113,
+            "centroid_lon": 78.56599116555554,
+            "num_accidents": 9,
+            "avg_severity": 2.888888888888889,
+            "cluster_density_score": 11.459155902616464
+        },
+        {
+            "cluster_id": 52,
+            "centroid_lat": 14.754666738,
+            "centroid_lon": 78.58108691533333,
+            "num_accidents": 15,
+            "avg_severity": 2.8,
+            "cluster_density_score": 19.098593171027442
+        },
+        {
+            "cluster_id": 53,
+            "centroid_lat": 14.6642897625,
+            "centroid_lon": 78.46622920666665,
+            "num_accidents": 12,
+            "avg_severity": 2.8333333333333335,
+            "cluster_density_score": 15.278874536821952
+        },
+        {
+            "cluster_id": 54,
+            "centroid_lat": 14.678581187999999,
+            "centroid_lon": 78.49853960200001,
+            "num_accidents": 5,
+            "avg_severity": 3.0,
+            "cluster_density_score": 6.366197723675814
+        },
+        {
+            "cluster_id": 55,
+            "centroid_lat": 14.800575162000001,
+            "centroid_lon": 78.54313751999999,
+            "num_accidents": 10,
+            "avg_severity": 3.0,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 56,
+            "centroid_lat": 14.75610451388889,
+            "centroid_lon": 78.62191248277777,
+            "num_accidents": 18,
+            "avg_severity": 2.611111111111111,
+            "cluster_density_score": 22.91831180523293
+        },
+        {
+            "cluster_id": 57,
+            "centroid_lat": 14.800892742307694,
+            "centroid_lon": 78.62309029076924,
+            "num_accidents": 13,
+            "avg_severity": 3.0,
+            "cluster_density_score": 16.552114081557114
+        },
+        {
+            "cluster_id": 58,
+            "centroid_lat": 14.674490097999998,
+            "centroid_lon": 78.500167243,
+            "num_accidents": 10,
+            "avg_severity": 2.8,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 59,
+            "centroid_lat": 14.742107006000001,
+            "centroid_lon": 78.627740757,
+            "num_accidents": 10,
+            "avg_severity": 2.8,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 60,
+            "centroid_lat": 14.679174009411765,
+            "centroid_lon": 78.61675068823529,
+            "num_accidents": 17,
+            "avg_severity": 2.764705882352941,
+            "cluster_density_score": 21.645072260497766
+        },
+        {
+            "cluster_id": 61,
+            "centroid_lat": 14.661492325555555,
+            "centroid_lon": 78.60501889555556,
+            "num_accidents": 9,
+            "avg_severity": 2.6666666666666665,
+            "cluster_density_score": 11.459155902616464
+        },
+        {
+            "cluster_id": 62,
+            "centroid_lat": 14.757419292727274,
+            "centroid_lon": 78.46960137727272,
+            "num_accidents": 11,
+            "avg_severity": 2.909090909090909,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 63,
+            "centroid_lat": 14.704319053999999,
+            "centroid_lon": 78.497374896,
+            "num_accidents": 10,
+            "avg_severity": 2.8,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 64,
+            "centroid_lat": 14.705919996666665,
+            "centroid_lon": 78.61923419333333,
+            "num_accidents": 9,
+            "avg_severity": 2.888888888888889,
+            "cluster_density_score": 11.459155902616464
+        },
+        {
+            "cluster_id": 65,
+            "centroid_lat": 14.731906775714288,
+            "centroid_lon": 78.62082050714285,
+            "num_accidents": 14,
+            "avg_severity": 2.857142857142857,
+            "cluster_density_score": 17.82535362629228
+        },
+        {
+            "cluster_id": 66,
+            "centroid_lat": 14.72934889333333,
+            "centroid_lon": 78.56516290333333,
+            "num_accidents": 9,
+            "avg_severity": 2.7777777777777777,
+            "cluster_density_score": 11.459155902616464
+        },
+        {
+            "cluster_id": 67,
+            "centroid_lat": 14.732031724999999,
+            "centroid_lon": 78.52300529200001,
+            "num_accidents": 10,
+            "avg_severity": 2.9,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 68,
+            "centroid_lat": 14.780187545999999,
+            "centroid_lon": 78.595903773,
+            "num_accidents": 10,
+            "avg_severity": 2.7,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 69,
+            "centroid_lat": 14.673019839999998,
+            "centroid_lon": 78.600543461,
+            "num_accidents": 10,
+            "avg_severity": 3.0,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 70,
+            "centroid_lat": 14.708867607000002,
+            "centroid_lon": 78.51525973800001,
+            "num_accidents": 10,
+            "avg_severity": 2.7,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 71,
+            "centroid_lat": 14.730978155714286,
+            "centroid_lon": 78.59199342357142,
+            "num_accidents": 14,
+            "avg_severity": 2.4285714285714284,
+            "cluster_density_score": 17.82535362629228
+        },
+        {
+            "cluster_id": 72,
+            "centroid_lat": 14.659399957272727,
+            "centroid_lon": 78.47741513636365,
+            "num_accidents": 11,
+            "avg_severity": 2.909090909090909,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 73,
+            "centroid_lat": 14.665525432499999,
+            "centroid_lon": 78.56006505833334,
+            "num_accidents": 12,
+            "avg_severity": 2.9166666666666665,
+            "cluster_density_score": 15.278874536821952
+        },
+        {
+            "cluster_id": 74,
+            "centroid_lat": 14.664055431111112,
+            "centroid_lon": 78.50243630444443,
+            "num_accidents": 9,
+            "avg_severity": 2.7777777777777777,
+            "cluster_density_score": 11.459155902616464
+        },
+        {
+            "cluster_id": 75,
+            "centroid_lat": 14.72778798,
+            "centroid_lon": 78.58504547285715,
+            "num_accidents": 7,
+            "avg_severity": 3.0,
+            "cluster_density_score": 8.91267681314614
+        },
+        {
+            "cluster_id": 76,
+            "centroid_lat": 27.097333678034612,
+            "centroid_lon": 93.62165182926923,
+            "num_accidents": 2600,
+            "avg_severity": 2.893846153846154,
+            "cluster_density_score": 3310.422816311423
+        },
+        {
+            "cluster_id": 77,
+            "centroid_lat": 26.74381011611538,
+            "centroid_lon": 94.19891360400769,
+            "num_accidents": 2600,
+            "avg_severity": 2.9092307692307693,
+            "cluster_density_score": 3310.422816311423
+        },
+        {
+            "cluster_id": 78,
+            "centroid_lat": 25.777779490869232,
+            "centroid_lon": 87.47527616181154,
+            "num_accidents": 2600,
+            "avg_severity": 2.916153846153846,
+            "cluster_density_score": 3310.422816311423
+        },
+        {
+            "cluster_id": 79,
+            "centroid_lat": 22.078147014423077,
+            "centroid_lon": 82.15248674189999,
+            "num_accidents": 2600,
+            "avg_severity": 2.8915384615384614,
+            "cluster_density_score": 3310.422816311423
+        },
+        {
+            "cluster_id": 80,
+            "centroid_lat": 15.348185783,
+            "centroid_lon": 74.001011801,
+            "num_accidents": 10,
+            "avg_severity": 2.9,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 81,
+            "centroid_lat": 15.265667625666664,
+            "centroid_lon": 73.96761022933335,
+            "num_accidents": 30,
+            "avg_severity": 2.9,
+            "cluster_density_score": 38.197186342054884
+        },
+        {
+            "cluster_id": 82,
+            "centroid_lat": 15.34584961625,
+            "centroid_lon": 74.13653194062499,
+            "num_accidents": 16,
+            "avg_severity": 3.0,
+            "cluster_density_score": 20.371832715762604
+        },
+        {
+            "cluster_id": 83,
+            "centroid_lat": 15.186524225,
+            "centroid_lon": 74.013831409375,
+            "num_accidents": 16,
+            "avg_severity": 3.0,
+            "cluster_density_score": 20.371832715762604
+        },
+        {
+            "cluster_id": 84,
+            "centroid_lat": 15.263799733636365,
+            "centroid_lon": 74.01527629909091,
+            "num_accidents": 11,
+            "avg_severity": 2.8181818181818183,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 85,
+            "centroid_lat": 15.224181393999997,
+            "centroid_lon": 74.04849314319999,
+            "num_accidents": 25,
+            "avg_severity": 2.88,
+            "cluster_density_score": 31.830988618379067
+        },
+        {
+            "cluster_id": 86,
+            "centroid_lat": 15.350814135454545,
+            "centroid_lon": 74.03337310272728,
+            "num_accidents": 11,
+            "avg_severity": 3.0,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 87,
+            "centroid_lat": 15.294238665833332,
+            "centroid_lon": 74.11935226,
+            "num_accidents": 12,
+            "avg_severity": 2.9166666666666665,
+            "cluster_density_score": 15.278874536821952
+        },
+        {
+            "cluster_id": 88,
+            "centroid_lat": 15.239387765333333,
+            "centroid_lon": 74.04187307866667,
+            "num_accidents": 15,
+            "avg_severity": 2.933333333333333,
+            "cluster_density_score": 19.098593171027442
+        },
+        {
+            "cluster_id": 89,
+            "centroid_lat": 15.301425116,
+            "centroid_lon": 74.04656303933334,
+            "num_accidents": 15,
+            "avg_severity": 2.7333333333333334,
+            "cluster_density_score": 19.098593171027442
+        },
+        {
+            "cluster_id": 90,
+            "centroid_lat": 15.361562782000002,
+            "centroid_lon": 74.12032894899998,
+            "num_accidents": 10,
+            "avg_severity": 3.0,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 91,
+            "centroid_lat": 15.224948046666668,
+            "centroid_lon": 74.063711164,
+            "num_accidents": 15,
+            "avg_severity": 2.933333333333333,
+            "cluster_density_score": 19.098593171027442
+        },
+        {
+            "cluster_id": 92,
+            "centroid_lat": 15.340426239090908,
+            "centroid_lon": 73.99513097818182,
+            "num_accidents": 11,
+            "avg_severity": 2.909090909090909,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 93,
+            "centroid_lat": 15.269249897,
+            "centroid_lon": 74.137907787,
+            "num_accidents": 10,
+            "avg_severity": 2.8,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 94,
+            "centroid_lat": 15.30433811909091,
+            "centroid_lon": 73.97846463636364,
+            "num_accidents": 11,
+            "avg_severity": 2.8181818181818183,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 95,
+            "centroid_lat": 15.297929933636366,
+            "centroid_lon": 74.02766086727273,
+            "num_accidents": 11,
+            "avg_severity": 2.909090909090909,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 96,
+            "centroid_lat": 15.308331540000001,
+            "centroid_lon": 73.9584517890909,
+            "num_accidents": 11,
+            "avg_severity": 2.909090909090909,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 97,
+            "centroid_lat": 15.324697950000001,
+            "centroid_lon": 74.068660877,
+            "num_accidents": 10,
+            "avg_severity": 3.0,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 98,
+            "centroid_lat": 15.277669775000001,
+            "centroid_lon": 74.10459136,
+            "num_accidents": 10,
+            "avg_severity": 2.8,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 99,
+            "centroid_lat": 15.342485863000002,
+            "centroid_lon": 73.961221634,
+            "num_accidents": 10,
+            "avg_severity": 2.9,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 100,
+            "centroid_lat": 15.282980745,
+            "centroid_lon": 74.03341558700001,
+            "num_accidents": 10,
+            "avg_severity": 2.9,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 101,
+            "centroid_lat": 15.178322409166666,
+            "centroid_lon": 74.07919835,
+            "num_accidents": 12,
+            "avg_severity": 2.9166666666666665,
+            "cluster_density_score": 15.278874536821952
+        },
+        {
+            "cluster_id": 102,
+            "centroid_lat": 15.303747607142856,
+            "centroid_lon": 74.05592797999999,
+            "num_accidents": 7,
+            "avg_severity": 3.0,
+            "cluster_density_score": 8.91267681314614
+        },
+        {
+            "cluster_id": 103,
+            "centroid_lat": 15.197985536363637,
+            "centroid_lon": 74.01981765454545,
+            "num_accidents": 11,
+            "avg_severity": 2.909090909090909,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 104,
+            "centroid_lat": 15.17863216818182,
+            "centroid_lon": 74.12635208363636,
+            "num_accidents": 11,
+            "avg_severity": 2.909090909090909,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 105,
+            "centroid_lat": 23.040134411924686,
+            "centroid_lon": 72.64604861280336,
+            "num_accidents": 239,
+            "avg_severity": 2.723849372384937,
+            "cluster_density_score": 304.3042511917039
+        },
+        {
+            "cluster_id": 106,
+            "centroid_lat": 22.982461168988763,
+            "centroid_lon": 72.62880828786517,
+            "num_accidents": 89,
+            "avg_severity": 2.831460674157303,
+            "cluster_density_score": 113.31831948142948
+        },
+        {
+            "cluster_id": 107,
+            "centroid_lat": 23.07578392043269,
+            "centroid_lon": 72.56816413903847,
+            "num_accidents": 208,
+            "avg_severity": 2.7788461538461537,
+            "cluster_density_score": 264.83382530491383
+        },
+        {
+            "cluster_id": 108,
+            "centroid_lat": 23.01570427748731,
+            "centroid_lon": 72.56696725362944,
+            "num_accidents": 394,
+            "avg_severity": 2.730964467005076,
+            "cluster_density_score": 501.6563806256541
+        },
+        {
+            "cluster_id": 109,
+            "centroid_lat": 23.01496257,
+            "centroid_lon": 72.62762718600001,
+            "num_accidents": 20,
+            "avg_severity": 2.65,
+            "cluster_density_score": 25.464790894703256
+        },
+        {
+            "cluster_id": 110,
+            "centroid_lat": 23.082060981761657,
+            "centroid_lon": 72.63802148994819,
+            "num_accidents": 193,
+            "avg_severity": 2.7927461139896375,
+            "cluster_density_score": 245.7352321338864
+        },
+        {
+            "cluster_id": 111,
+            "centroid_lat": 23.030590937391302,
+            "centroid_lon": 72.62236475434783,
+            "num_accidents": 92,
+            "avg_severity": 2.760869565217391,
+            "cluster_density_score": 117.13803811563497
+        },
+        {
+            "cluster_id": 112,
+            "centroid_lat": 23.059414148571427,
+            "centroid_lon": 72.53824334642857,
+            "num_accidents": 14,
+            "avg_severity": 2.7857142857142856,
+            "cluster_density_score": 17.82535362629228
+        },
+        {
+            "cluster_id": 113,
+            "centroid_lat": 23.02973353942029,
+            "centroid_lon": 72.52267258057972,
+            "num_accidents": 69,
+            "avg_severity": 2.753623188405797,
+            "cluster_density_score": 87.85352858672623
+        },
+        {
+            "cluster_id": 114,
+            "centroid_lat": 22.977176704305556,
+            "centroid_lon": 72.52474121416667,
+            "num_accidents": 72,
+            "avg_severity": 2.638888888888889,
+            "cluster_density_score": 91.67324722093171
+        },
+        {
+            "cluster_id": 115,
+            "centroid_lat": 23.072316255568182,
+            "centroid_lon": 72.53262084386364,
+            "num_accidents": 88,
+            "avg_severity": 2.715909090909091,
+            "cluster_density_score": 112.04507993669432
+        },
+        {
+            "cluster_id": 116,
+            "centroid_lat": 23.041667768210527,
+            "centroid_lon": 72.5934723291579,
+            "num_accidents": 95,
+            "avg_severity": 2.7473684210526317,
+            "cluster_density_score": 120.95775674984046
+        },
+        {
+            "cluster_id": 117,
+            "centroid_lat": 22.99461526352941,
+            "centroid_lon": 72.60752688607843,
+            "num_accidents": 51,
+            "avg_severity": 2.7254901960784315,
+            "cluster_density_score": 64.9352167814933
+        },
+        {
+            "cluster_id": 118,
+            "centroid_lat": 23.045203014363636,
+            "centroid_lon": 72.53060063181817,
+            "num_accidents": 55,
+            "avg_severity": 2.690909090909091,
+            "cluster_density_score": 70.02817496043394
+        },
+        {
+            "cluster_id": 119,
+            "centroid_lat": 23.00337860087719,
+            "centroid_lon": 72.64341968640352,
+            "num_accidents": 114,
+            "avg_severity": 2.7719298245614037,
+            "cluster_density_score": 145.14930809980856
+        },
+        {
+            "cluster_id": 120,
+            "centroid_lat": 23.079229058205126,
+            "centroid_lon": 72.60044803179487,
+            "num_accidents": 39,
+            "avg_severity": 2.769230769230769,
+            "cluster_density_score": 49.65634224467134
+        },
+        {
+            "cluster_id": 121,
+            "centroid_lat": 22.96658775083333,
+            "centroid_lon": 72.60182523166667,
+            "num_accidents": 12,
+            "avg_severity": 2.5833333333333335,
+            "cluster_density_score": 15.278874536821952
+        },
+        {
+            "cluster_id": 122,
+            "centroid_lat": 22.978862218823526,
+            "centroid_lon": 72.55843605313726,
+            "num_accidents": 51,
+            "avg_severity": 2.588235294117647,
+            "cluster_density_score": 64.9352167814933
+        },
+        {
+            "cluster_id": 123,
+            "centroid_lat": 23.068326539090908,
+            "centroid_lon": 72.61453961636364,
+            "num_accidents": 11,
+            "avg_severity": 2.6363636363636362,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 124,
+            "centroid_lat": 22.999801515263158,
+            "centroid_lon": 72.54339018368422,
+            "num_accidents": 19,
+            "avg_severity": 2.789473684210526,
+            "cluster_density_score": 24.19155134996809
+        },
+        {
+            "cluster_id": 125,
+            "centroid_lat": 22.994952483478254,
+            "centroid_lon": 72.5228554021739,
+            "num_accidents": 23,
+            "avg_severity": 2.739130434782609,
+            "cluster_density_score": 29.284509528908742
+        },
+        {
+            "cluster_id": 126,
+            "centroid_lat": 23.031658872,
+            "centroid_lon": 72.534622864,
+            "num_accidents": 5,
+            "avg_severity": 2.4,
+            "cluster_density_score": 6.366197723675814
+        },
+        {
+            "cluster_id": 127,
+            "centroid_lat": 22.989737778095236,
+            "centroid_lon": 72.54216679333334,
+            "num_accidents": 21,
+            "avg_severity": 2.857142857142857,
+            "cluster_density_score": 26.73803043943842
+        },
+        {
+            "cluster_id": 128,
+            "centroid_lat": 22.97224745861111,
+            "centroid_lon": 72.65682854416667,
+            "num_accidents": 36,
+            "avg_severity": 2.888888888888889,
+            "cluster_density_score": 45.83662361046586
+        },
+        {
+            "cluster_id": 129,
+            "centroid_lat": 23.08633358964286,
+            "centroid_lon": 72.52117693821428,
+            "num_accidents": 28,
+            "avg_severity": 2.6785714285714284,
+            "cluster_density_score": 35.65070725258456
+        },
+        {
+            "cluster_id": 130,
+            "centroid_lat": 22.99270430785714,
+            "centroid_lon": 72.56542380785713,
+            "num_accidents": 14,
+            "avg_severity": 2.642857142857143,
+            "cluster_density_score": 17.82535362629228
+        },
+        {
+            "cluster_id": 131,
+            "centroid_lat": 23.017696747692305,
+            "centroid_lon": 72.58919610538463,
+            "num_accidents": 13,
+            "avg_severity": 2.769230769230769,
+            "cluster_density_score": 16.552114081557114
+        },
+        {
+            "cluster_id": 132,
+            "centroid_lat": 23.007232022999997,
+            "centroid_lon": 72.52565757849999,
+            "num_accidents": 20,
+            "avg_severity": 2.9,
+            "cluster_density_score": 25.464790894703256
+        },
+        {
+            "cluster_id": 133,
+            "centroid_lat": 22.968502963124998,
+            "centroid_lon": 72.526602725,
+            "num_accidents": 16,
+            "avg_severity": 2.9375,
+            "cluster_density_score": 20.371832715762604
+        },
+        {
+            "cluster_id": 134,
+            "centroid_lat": 23.06351009869565,
+            "centroid_lon": 72.60689773086956,
+            "num_accidents": 23,
+            "avg_severity": 2.8260869565217392,
+            "cluster_density_score": 29.284509528908742
+        },
+        {
+            "cluster_id": 135,
+            "centroid_lat": 22.99484654,
+            "centroid_lon": 72.55301117333335,
+            "num_accidents": 9,
+            "avg_severity": 2.7777777777777777,
+            "cluster_density_score": 11.459155902616464
+        },
+        {
+            "cluster_id": 136,
+            "centroid_lat": 22.978269317,
+            "centroid_lon": 72.59698608400001,
+            "num_accidents": 10,
+            "avg_severity": 3.0,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 137,
+            "centroid_lat": 23.090317522,
+            "centroid_lon": 72.59753223299998,
+            "num_accidents": 10,
+            "avg_severity": 2.8,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 138,
+            "centroid_lat": 22.989332498499998,
+            "centroid_lon": 72.66215683249999,
+            "num_accidents": 20,
+            "avg_severity": 2.8,
+            "cluster_density_score": 25.464790894703256
+        },
+        {
+            "cluster_id": 139,
+            "centroid_lat": 23.000132164285713,
+            "centroid_lon": 72.59831823142858,
+            "num_accidents": 7,
+            "avg_severity": 2.7142857142857144,
+            "cluster_density_score": 8.91267681314614
+        },
+        {
+            "cluster_id": 140,
+            "centroid_lat": 23.00997008,
+            "centroid_lon": 72.61787646100001,
+            "num_accidents": 10,
+            "avg_severity": 2.7,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 141,
+            "centroid_lat": 22.997800826000002,
+            "centroid_lon": 72.51166102999998,
+            "num_accidents": 15,
+            "avg_severity": 2.8,
+            "cluster_density_score": 19.098593171027442
+        },
+        {
+            "cluster_id": 142,
+            "centroid_lat": 22.980718523,
+            "centroid_lon": 72.650008294,
+            "num_accidents": 10,
+            "avg_severity": 2.9,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 143,
+            "centroid_lat": 22.969319018,
+            "centroid_lon": 72.622795146,
+            "num_accidents": 10,
+            "avg_severity": 2.8,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 144,
+            "centroid_lat": 23.012995264285713,
+            "centroid_lon": 72.53618246571429,
+            "num_accidents": 7,
+            "avg_severity": 2.4285714285714284,
+            "cluster_density_score": 8.91267681314614
+        },
+        {
+            "cluster_id": 145,
+            "centroid_lat": 23.037898326666667,
+            "centroid_lon": 72.60160674000001,
+            "num_accidents": 3,
+            "avg_severity": 3.0,
+            "cluster_density_score": 3.819718634205488
+        },
+        {
+            "cluster_id": 146,
+            "centroid_lat": 23.020087666000002,
+            "centroid_lon": 72.511020878,
+            "num_accidents": 10,
+            "avg_severity": 2.7,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 147,
+            "centroid_lat": 22.977636483333335,
+            "centroid_lon": 72.61154435777777,
+            "num_accidents": 9,
+            "avg_severity": 2.888888888888889,
+            "cluster_density_score": 11.459155902616464
+        },
+        {
+            "cluster_id": 148,
+            "centroid_lat": 23.01505228625,
+            "centroid_lon": 72.51806547499999,
+            "num_accidents": 8,
+            "avg_severity": 2.5,
+            "cluster_density_score": 10.185916357881302
+        },
+        {
+            "cluster_id": 149,
+            "centroid_lat": 28.45533853556673,
+            "centroid_lon": 77.03878735167504,
+            "num_accidents": 2585,
+            "avg_severity": 2.721083172147002,
+            "cluster_density_score": 3291.3242231403956
+        },
+        {
+            "cluster_id": 150,
+            "centroid_lat": 13.006656705125295,
+            "centroid_lon": 77.59287957333203,
+            "num_accidents": 2554,
+            "avg_severity": 2.90407204385278,
+            "cluster_density_score": 3251.8537972536055
+        },
+        {
+            "cluster_id": 151,
+            "centroid_lat": 13.044396604375,
+            "centroid_lon": 77.674646711875,
+            "num_accidents": 16,
+            "avg_severity": 2.875,
+            "cluster_density_score": 20.371832715762604
+        },
+        {
+            "cluster_id": 152,
+            "centroid_lat": 12.972214876999999,
+            "centroid_lon": 77.61363763799999,
+            "num_accidents": 10,
+            "avg_severity": 2.8,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 153,
+            "centroid_lat": 8.880354909968077,
+            "centroid_lon": 76.65519993286922,
+            "num_accidents": 2600,
+            "avg_severity": 2.9046153846153846,
+            "cluster_density_score": 3310.422816311423
+        },
+        {
+            "cluster_id": 154,
+            "centroid_lat": 22.729007673834616,
+            "centroid_lon": 75.86389031201539,
+            "num_accidents": 2600,
+            "avg_severity": 2.828846153846154,
+            "cluster_density_score": 3310.422816311423
+        },
+        {
+            "cluster_id": 155,
+            "centroid_lat": 26.46399366186923,
+            "centroid_lon": 74.64363117316155,
+            "num_accidents": 1300,
+            "avg_severity": 2.8146153846153847,
+            "cluster_density_score": 1655.2114081557115
+        },
+        {
+            "cluster_id": 156,
+            "centroid_lat": 26.461956738469233,
+            "centroid_lon": 74.60254916843077,
+            "num_accidents": 1300,
+            "avg_severity": 2.7776923076923077,
+            "cluster_density_score": 1655.2114081557115
+        },
+        {
+            "cluster_id": 157,
+            "centroid_lat": 26.45882620481154,
+            "centroid_lon": 80.30222209078846,
+            "num_accidents": 2600,
+            "avg_severity": 2.8423076923076924,
+            "cluster_density_score": 3310.422816311423
+        },
+        {
+            "cluster_id": 158,
+            "centroid_lat": 28.630584774015997,
+            "centroid_lon": 77.21488330707722,
+            "num_accidents": 9751,
+            "avg_severity": 2.865654804635422,
+            "cluster_density_score": 12415.358800712573
+        },
+        {
+            "cluster_id": 159,
+            "centroid_lat": 28.53798321375,
+            "centroid_lon": 77.361873816875,
+            "num_accidents": 48,
+            "avg_severity": 2.7916666666666665,
+            "cluster_density_score": 61.11549814728781
+        },
+        {
+            "cluster_id": 160,
+            "centroid_lat": 28.723643332,
+            "centroid_lon": 77.30841639299999,
+            "num_accidents": 10,
+            "avg_severity": 2.5,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 161,
+            "centroid_lat": 28.649202033636367,
+            "centroid_lon": 77.06228736181818,
+            "num_accidents": 11,
+            "avg_severity": 2.8181818181818183,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 162,
+            "centroid_lat": 28.721411097692307,
+            "centroid_lon": 77.12572222384614,
+            "num_accidents": 13,
+            "avg_severity": 2.8461538461538463,
+            "cluster_density_score": 16.552114081557114
+        },
+        {
+            "cluster_id": 163,
+            "centroid_lat": 28.536183187777777,
+            "centroid_lon": 77.08924092444445,
+            "num_accidents": 9,
+            "avg_severity": 2.888888888888889,
+            "cluster_density_score": 11.459155902616464
+        },
+        {
+            "cluster_id": 164,
+            "centroid_lat": 18.56817582846944,
+            "centroid_lon": 73.84936193745749,
+            "num_accidents": 5939,
+            "avg_severity": 2.8691698939215358,
+            "cluster_density_score": 7561.769656182131
+        },
+        {
+            "cluster_id": 165,
+            "centroid_lat": 18.619319550526313,
+            "centroid_lon": 73.73776788842105,
+            "num_accidents": 38,
+            "avg_severity": 2.763157894736842,
+            "cluster_density_score": 48.38310269993618
+        },
+        {
+            "cluster_id": 166,
+            "centroid_lat": 18.539199619999998,
+            "centroid_lon": 73.961705237,
+            "num_accidents": 10,
+            "avg_severity": 3.0,
+            "cluster_density_score": 12.732395447351628
+        },
+        {
+            "cluster_id": 167,
+            "centroid_lat": 18.491646321481483,
+            "centroid_lon": 73.84142158296297,
+            "num_accidents": 27,
+            "avg_severity": 2.962962962962963,
+            "cluster_density_score": 34.37746770784939
+        },
+        {
+            "cluster_id": 168,
+            "centroid_lat": 18.58354828,
+            "centroid_lon": 73.73498963727273,
+            "num_accidents": 11,
+            "avg_severity": 3.0,
+            "cluster_density_score": 14.00563499208679
+        },
+        {
+            "cluster_id": 169,
+            "centroid_lat": 18.601933724117647,
+            "centroid_lon": 73.7875268582353,
+            "num_accidents": 17,
+            "avg_severity": 3.0,
+            "cluster_density_score": 21.645072260497766
+        },
+        {
+            "cluster_id": 170,
+            "centroid_lat": 18.5596396175,
+            "centroid_lon": 73.96072340666667,
+            "num_accidents": 12,
+            "avg_severity": 2.8333333333333335,
+            "cluster_density_score": 15.278874536821952
+        },
+        {
+            "cluster_id": 171,
+            "centroid_lat": 18.602173395,
+            "centroid_lon": 73.74123378249999,
+            "num_accidents": 8,
+            "avg_severity": 2.75,
+            "cluster_density_score": 10.185916357881302
+        },
+        {
+            "cluster_id": 172,
+            "centroid_lat": 18.516260457500003,
+            "centroid_lon": 73.89119529,
+            "num_accidents": 4,
+            "avg_severity": 3.0,
+            "cluster_density_score": 5.092958178940651
+        },
+        {
+            "cluster_id": 173,
+            "centroid_lat": 18.491992054444445,
+            "centroid_lon": 73.96039679333335,
+            "num_accidents": 9,
+            "avg_severity": 3.0,
+            "cluster_density_score": 11.459155902616464
+        }
+    ]
+}

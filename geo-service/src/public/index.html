@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Geo Analysis Intelligence</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --primary: #2563eb;
+        --primary-hover: #1d4ed8;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text-main: #0f172a;
+        --text-muted: #64748b;
+        --border: #e2e8f0;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: var(--bg);
+        color: var(--text-main);
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .container {
+        width: 90%;
+        max-width: 800px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        padding: 3rem;
+        border-radius: 20px;
+        box-shadow:
+          0 10px 25px -5px rgba(0, 0, 0, 0.05),
+          0 8px 10px -6px rgba(0, 0, 0, 0.05);
+      }
+      h1 {
+        font-size: 2.25rem;
+        font-weight: 800;
+        margin-bottom: 0.5rem;
+        color: var(--text-main);
+        letter-spacing: -0.025em;
+      }
+      p.subtitle {
+        color: var(--text-muted);
+        margin-bottom: 2.5rem;
+        font-size: 1.1rem;
+      }
+      .input-group {
+        display: flex;
+        gap: 0.75rem;
+        margin-bottom: 2rem;
+      }
+      input {
+        flex: 1;
+        background: #ffffff;
+        border: 1px solid var(--border);
+        padding: 0.875rem 1.25rem;
+        border-radius: 10px;
+        color: var(--text-main);
+        font-size: 1rem;
+        transition: all 0.2s;
+      }
+      input:focus {
+        outline: none;
+        border-color: var(--primary);
+        box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+      }
+      button {
+        background: var(--primary);
+        color: white;
+        border: none;
+        padding: 0.875rem 2rem;
+        border-radius: 10px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+      button:hover {
+        background: var(--primary-hover);
+      }
+      .result-card {
+        display: none;
+        background: #f8fafc;
+        border: 1px solid var(--border);
+        padding: 2rem;
+        border-radius: 16px;
+        margin-top: 2rem;
+        animation: fadeIn 0.4s ease-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(5px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .risk-badge {
+        padding: 0.4rem 1rem;
+        border-radius: 8px;
+        font-size: 0.875rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.025em;
+      }
+      .risk-high {
+        background: #fee2e2;
+        color: #991b1b;
+      }
+      .risk-medium {
+        background: #fef3c7;
+        color: #92400e;
+      }
+      .risk-low {
+        background: #dcfce7;
+        color: #166534;
+      }
+
+      pre {
+        background: #1e293b;
+        padding: 1.25rem;
+        border-radius: 12px;
+        overflow-x: auto;
+        font-size: 0.875rem;
+        color: #38bdf8;
+        border: 1px solid #334155;
+      }
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 1.25rem;
+        margin-top: 1.5rem;
+      }
+      .stat-item {
+        background: #ffffff;
+        border: 1px solid var(--border);
+        padding: 1.25rem;
+        border-radius: 12px;
+        text-align: center;
+      }
+      .stat-value {
+        font-weight: 800;
+        font-size: 1.5rem;
+        color: var(--primary);
+      }
+      .stat-label {
+        font-size: 0.75rem;
+        color: var(--text-muted);
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-top: 0.25rem;
+      }
+      .loader {
+        display: none;
+        text-align: center;
+        padding: 2rem;
+      }
+      .spinner {
+        width: 32px;
+        height: 32px;
+        border: 3px solid #e2e8f0;
+        border-top: 3px solid var(--primary);
+        border-radius: 50%;
+        animation: spin 0.8s linear infinite;
+        display: inline-block;
+      }
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Geo Risk Engine</h1>
+      <p class="subtitle">
+        Infrastructure Risk Intelligence for Multi-Agent Systems
+      </p>
+
+      <div class="input-group">
+        <input
+          type="text"
+          id="locationInput"
+          placeholder="Enter location (e.g. Navale Bridge, Pune)"
+          value="Navale Bridge, Pune, Maharashtra"
+        />
+        <button onclick="analyze()">Analyze Risk</button>
+      </div>
+
+      <div id="loader" class="loader">
+        <div class="spinner"></div>
+        <p style="margin-top: 1rem; color: #94a3b8">
+          Consulting satellite data & road networks...
+        </p>
+      </div>
+
+      <div id="result" class="result-card">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1.5rem;
+          "
+        >
+          <div>
+            <h3 id="res-location" style="margin: 0; font-size: 1.5rem">
+              Location Name
+            </h3>
+            <div style="display: flex; gap: 0.5rem; align-items: center; margin-top: 0.25rem;">
+                <p id="res-coords" style="color: #64748b; margin: 0;">
+                  18.45, 73.85
+                </p>
+                <span id="weight-version" style="font-size: 0.65rem; color: #94a3b8; background: #f1f5f9; padding: 2px 6px; border-radius: 4px; border: 1px solid #e2e8f0; font-weight: 600;">v2.1</span>
+            </div>
+          </div>
+          <div style="text-align: right;">
+              <span id="res-category" class="risk-badge risk-high">HIGH RISK</span>
+              <p id="volatility-warning" style="display:none; color: #ef4444; font-size: 0.7rem; font-weight: 800; margin-top: 5px; text-transform: uppercase;">⚠️ Volatile Risk</p>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-value" id="stat-score">0.72</div>
+            <div class="stat-label">Overall Risk</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="stat-weather">0.1</div>
+            <div class="stat-label">Weather Risk</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="stat-hazard">0.1</div>
+            <div class="stat-label">Hazard Risk</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="stat-slope">0.6</div>
+            <div class="stat-label">Slope Gradient</div>
+          </div>
+        </div>
+
+        <div id="breakdown-container" style="margin-top: 2rem;">
+            <p style="color: #64748b; font-size: 0.8rem; text-transform: uppercase; font-weight: 700; margin-bottom: 1rem; border-bottom: 1px solid #e2e8f0; padding-bottom: 5px;">Contribution Breakdown</p>
+            <div id="breakdown-bars" style="display: grid; gap: 0.75rem;"></div>
+        </div>
+
+        <div id="hazard-box" style="margin-top: 1.5rem; display: none;">
+            <p style="color: #64748b; font-size: 0.8rem; text-transform: uppercase; font-weight: 700; margin-bottom: 0.5rem;">Infrastructure Hazards</p>
+            <div id="hazard-list" style="display: flex; gap: 0.5rem; flex-wrap: wrap;"></div>
+        </div>
+
+        <div style="margin-top: 3rem; border-top: 2px solid #f1f5f9; padding-top: 2rem;">
+            <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">Highway Corridor Intelligence</h2>
+            <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 1.5rem;">Propagation analysis (10km upstream/downstream)</p>
+            
+            <button onclick="analyzeCorridor()" id="btn-corridor" style="background: #0f172a; width: 100%;">Run 20km Corridor Analysis</button>
+            
+            <div id="corridor-result" style="display: none; margin-top: 2rem;">
+                <div class="stats-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="stat-item">
+                        <div class="stat-value" id="cor-upstream">0.6</div>
+                        <div class="stat-label">Upstream Avg</div>
+                    </div>
+                    <div class="stat-item" style="border: 2px solid var(--primary);">
+                        <div class="stat-value" id="cor-central">0.8</div>
+                        <div class="stat-label">Central Risk</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="cor-downstream">0.7</div>
+                        <div class="stat-label">Downstream Avg</div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem; background: #fff; padding: 1rem; border-radius: 12px; border: 1px solid var(--border);">
+                    <p style="color: #64748b; font-size: 0.75rem; text-transform: uppercase; font-weight: 800; margin-bottom: 1rem;">Risk Propagation Profile</p>
+                    <div id="corridor-chart" style="display: flex; align-items: flex-end; gap: 4px; height: 100px;">
+                        <!-- Dynamic bars -->
+                    </div>
+                    <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:0.65rem; color:#94a3b8; font-weight:700;">
+                        <span>10km UPSTREAM</span>
+                        <span>0km</span>
+                        <span>10km DOWNSTREAM</span>
+                    </div>
+                </div>
+
+                <div id="corridor-meta" style="margin-top: 1.5rem; font-size: 0.85rem; color: #475569;">
+                    <p id="cor-trend">Trend: Loading...</p>
+                    <p id="cor-hotspot">Hotspot: Loading...</p>
+                </div>
+            </div>
+        </div>
+
+        <h4 style="margin: 2rem 0 1rem 0; color: #94a3b8; font-weight: 600">
+          Raw Intelligence Feed
+        </h4>
+        <pre id="raw-json">{}</pre>
+      </div>
+    </div>
+
+    <script>
+      async function analyze() {
+        const location = document.getElementById("locationInput").value;
+        const loader = document.getElementById("loader");
+        const result = document.getElementById("result");
+
+        if (!location) return;
+
+        loader.style.display = "block";
+        result.style.display = "none";
+
+        try {
+          const response = await fetch("/api/geo/analyze", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ location }),
+          });
+
+          const data = await response.json();
+
+          if (data.error) throw new Error(data.message || data.error);
+
+          document.getElementById("res-location").innerText =
+            data.location_name;
+          document.getElementById("res-coords").innerText =
+            `${data.coordinates.latitude.toFixed(4)}, ${data.coordinates.longitude.toFixed(4)}`;
+          document.getElementById("res-category").innerText =
+            `${data.risk_category} RISK`;
+          document.getElementById("res-category").className =
+            `risk-badge risk-${data.risk_category.toLowerCase()}`;
+
+          document.getElementById("stat-score").innerText =
+            data.overall_infrastructure_risk_score;
+          document.getElementById("stat-weather").innerText = (data.risk_breakdown?.weather?.raw || 0).toFixed(2);
+          document.getElementById("stat-hazard").innerText = (data.risk_breakdown?.hazard?.raw || 0).toFixed(2);
+          document.getElementById("stat-slope").innerText = 
+            (data.slope_gradient_percentage || 0) + "%";
+          
+          document.getElementById("weight-version").innerText = data.weight_version || "v2.1";
+          document.getElementById("volatility-warning").style.display = data.risk_volatility_flag ? 'block' : 'none';
+
+          // Render Breakdown Bars
+          const breakdownBars = document.getElementById('breakdown-bars');
+          breakdownBars.innerHTML = '';
+          if (data.risk_breakdown) {
+              Object.entries(data.risk_breakdown).forEach(([key, val]) => {
+                  const percent = Math.round(val.contribution * 100);
+                  const barHtml = `
+                    <div>
+                        <div style="display:flex; justify-content:space-between; font-size:0.7rem; margin-bottom:4px;">
+                            <span style="text-transform:capitalize; font-weight:600;">${key.replace('_', ' ')}</span>
+                            <span style="color:var(--primary); font-weight:700;">${(val.contribution * 100).toFixed(1)}% weight impact</span>
+                        </div>
+                        <div style="height:6px; background:#f1f5f9; border-radius:10px; overflow:hidden;">
+                            <div style="height:100%; width:${val.raw * 100}%; background:var(--primary); opacity:${val.weight * 2}; border-radius:10px;"></div>
+                        </div>
+                    </div>
+                  `;
+                  breakdownBars.insertAdjacentHTML('beforeend', barHtml);
+              });
+          }
+
+          // Render Hazard Tags
+          const hazardBox = document.getElementById('hazard-box');
+          const hazardList = document.getElementById('hazard-list');
+          hazardList.innerHTML = '';
+          
+          if (data.hazard_tags_detected && data.hazard_tags_detected.length > 0) {
+              hazardBox.style.display = 'block';
+              data.hazard_tags_detected.forEach(tag => {
+                  const span = document.createElement('span');
+                  span.className = 'risk-badge risk-medium';
+                  span.style.fontSize = '0.7rem';
+                  span.innerText = tag.replace(/_/g, ' ');
+                  hazardList.appendChild(span);
+              });
+          } else {
+              hazardBox.style.display = 'none';
+          }
+
+          document.getElementById("raw-json").innerText = JSON.stringify(
+            data,
+            null,
+            2,
+          );
+
+          result.style.display = "block";
+        } catch (err) {
+          alert("Analysis failed: " + err.message);
+        } finally {
+          loader.style.display = "none";
+        }
+      }
+      async function analyzeCorridor() {
+        const location = document.getElementById("locationInput").value;
+        const btn = document.getElementById("btn-corridor");
+        const resDiv = document.getElementById("corridor-result");
+        const chart = document.getElementById("corridor-chart");
+
+        if (!location) return;
+
+        btn.innerText = "Analyzing 20km Corridor...";
+        btn.disabled = true;
+
+        try {
+          const response = await fetch("/api/geo/analyze-corridor", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ location }),
+          });
+
+          const data = await response.json();
+          if (data.error) throw new Error(data.message || data.error);
+
+          document.getElementById("cor-upstream").innerText = data.upstream_avg_risk;
+          document.getElementById("cor-central").innerText = data.central_segment_risk;
+          document.getElementById("cor-downstream").innerText = data.downstream_avg_risk;
+          
+          document.getElementById("cor-trend").innerHTML = `<b>Trend:</b> ${data.risk_accumulation_flag ? '<span style="color:#ef4444">Accumulating Risk (Increasing Downstream)</span>' : 'Stable Corridor'}`;
+          document.getElementById("cor-hotspot").innerHTML = `<b>Hotspot:</b> Highest risk at KM marker <b>${data.hotspot_km_marker}</b> (${data.max_segment_risk})`;
+
+          // Render Chart
+          chart.innerHTML = '';
+          data.segments.forEach(seg => {
+              const bar = document.createElement('div');
+              const h = seg.segment_risk_score * 100;
+              bar.style.height = `${h}%`;
+              bar.style.flex = "1";
+              bar.style.borderRadius = "2px 2px 0 0";
+              
+              // Color based on risk
+              let color = "#10b981"; // green
+              if (seg.segment_risk_score > 0.35) color = "#f59e0b"; // amber
+              if (seg.segment_risk_score > 0.65) color = "#ef4444"; // red
+              
+              bar.style.background = color;
+              bar.title = `KM ${seg.km_marker}: ${seg.segment_risk_score}`;
+              chart.appendChild(bar);
+          });
+
+          resDiv.style.display = "block";
+          
+          // Also update raw JSON
+          document.getElementById("raw-json").innerText = JSON.stringify(data, null, 2);
+
+        } catch (err) {
+          alert("Corridor Analysis failed: " + err.message);
+        } finally {
+          btn.innerText = "Run 20km Corridor Analysis";
+          btn.disabled = false;
+        }
+      }
+    </script>
+  </body>
+</html>
